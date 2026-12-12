@@ -1,0 +1,303 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #203044;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  background: #102d46;
+  color: white;
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  color: #55d6c2;
+  margin-bottom: 45px;
+}
+
+.side-label {
+  font-size: 11px;
+  color: #91a7b8;
+  margin-bottom: 15px;
+}
+
+.menu {
+  padding: 15px;
+  margin-bottom: 8px;
+  border-radius: 9px;
+  color: #c2d0dc;
+  cursor: pointer;
+}
+
+.menu:hover,
+.menu.active {
+  background: #1d4965;
+  color: white;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  padding: 15px 5px;
+  font-size: 13px;
+  color: #c2d0dc;
+}
+
+.online-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  background: #45d6a3;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.main {
+  flex: 1;
+  padding: 30px;
+  min-width: 0;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.topbar h2 {
+  font-size: 23px;
+}
+
+.topbar p {
+  color: #8292a3;
+  margin-top: 7px;
+}
+
+.profile {
+  background: white;
+  padding: 12px 22px;
+  border-radius: 10px;
+}
+
+.welcome {
+  background: linear-gradient(120deg, #174a68, #278e91);
+  color: white;
+  padding: 30px;
+  border-radius: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.welcome h1 {
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.welcome p {
+  color: #d7eeee;
+  line-height: 1.6;
+}
+
+.welcome-icon {
+  font-size: 55px;
+  color: #76e5d3;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.stat-card,
+.chat-card,
+.activity-card {
+  background: white;
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: 0 3px 15px #18334d0b;
+}
+
+.stat-card span {
+  color: #7c8b9a;
+  font-size: 14px;
+}
+
+.stat-card h2 {
+  font-size: 29px;
+  margin: 13px 0;
+  color: #174d69;
+}
+
+.stat-card small {
+  color: #8c9aa8;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.chat-card {
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-header {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #edf0f3;
+  padding-bottom: 18px;
+}
+
+.chat-header h3 {
+  color: #174d69;
+  margin-bottom: 7px;
+}
+
+.chat-header small {
+  color: #8292a3;
+}
+
+.status {
+  color: #22a77b;
+  font-size: 13px;
+}
+
+.chat-messages {
+  flex: 1;
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.message {
+  max-width: 85%;
+  padding: 13px;
+  border-radius: 12px;
+  background: #edf6f8;
+  line-height: 1.5;
+}
+
+.message strong {
+  font-size: 12px;
+  color: #268b91;
+}
+
+.message p {
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+.message.user {
+  align-self: flex-end;
+  background: #e4edff;
+}
+
+.chat-input {
+  display: flex;
+  gap: 10px;
+  border-top: 1px solid #edf0f3;
+  padding-top: 18px;
+}
+
+.chat-input input {
+  flex: 1;
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #dce5eb;
+  border-radius: 9px;
+  outline: none;
+}
+
+.chat-input button {
+  border: none;
+  background: #208b91;
+  color: white;
+  padding: 0 20px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.activity-card h3 {
+  margin-bottom: 25px;
+}
+
+.activity {
+  display: flex;
+  gap: 13px;
+  margin-bottom: 25px;
+  align-items: flex-start;
+}
+
+.activity > span {
+  background: #e8f6f5;
+  color: #218d8c;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.activity strong {
+  font-size: 13px;
+}
+
+.activity p {
+  color: #8a99a7;
+  font-size: 12px;
+  margin-top: 7px;
+}
+
+@media (max-width: 900px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .sidebar {
+    width: 75px;
+    padding: 15px 8px;
+  }
+
+  .sidebar h2 {
+    font-size: 11px;
+  }
+
+  .menu {
+    font-size: 11px;
+    padding: 10px 5px;
+  }
+
+  .main {
+    padding: 15px;
+  }
+
+  .welcome h1 {
+    font-size: 19px;
+  }
+}

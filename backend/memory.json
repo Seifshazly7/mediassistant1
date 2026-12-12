@@ -1,0 +1,102 @@
+{
+  "demo-session": [
+    {
+      "role": "user",
+      "content": "My name is Ahmed"
+    },
+    {
+      "role": "assistant",
+      "content": "Nice to meet you, Ahmed! How can I assist you today?"
+    },
+    {
+      "role": "user",
+      "content": "What is my name?"
+    },
+    {
+      "role": "assistant",
+      "content": "Your name is Ahmed."
+    }
+  ],
+  "c5f88ca4-af57-4a2b-817b-02f87a2b9f6f": [
+    {
+      "role": "user",
+      "content": "Cancel booking number 1."
+    },
+    {
+      "role": "assistant",
+      "content": "Your booking has been successfully cancelled.\n\n**Cancelled Booking Details**\n- **Booking ID:** 1  \n- **Patient:** Ahmed  \n- **Doctor:** Dr. Ahmed (Cardiology)  \n- **Date:** 2026‑12‑15  \n- **Time:** 10:00 AM  \n- **Status:** Cancelled  \n\nIf you’d like to reschedule or need any further assistance, just let me know!"
+    },
+    {
+      "role": "user",
+      "content": "Show me all bookings."
+    },
+    {
+      "role": "assistant",
+      "content": "Here are all the current bookings in the system:\n\n| Booking ID | Patient | Doctor ID | Date | Time | Status |\n|------------|---------|-----------|------|------|--------|\n| 1 | Ahmed | D1 | 2026‑12‑15 | 10:00 AM | Cancelled |\n\nIf you’d like to reschedule, book a new appointment, or need any other assistance, just let me know!"
+    },
+    {
+      "role": "user",
+      "content": "Hello! What can you help me with?"
+    },
+    {
+      "role": "assistant",
+      "content": "Hello! I’m **MediAssist**, your virtual assistant for the hospital’s scheduling and information services. Here’s what I can help you with:\n\n| Service | What I can do |\n|---------|----------------|\n| **Find a doctor** | Search for doctors by department or specialty. |\n| **Check appointment slots** | Look up available dates and times for a specific doctor. |\n| **Book an appointment** | Reserve a time slot for you (or a family member) once you give me the patient name, doctor, date and time. |\n| **View bookings** | Show all of your current bookings or the entire list of bookings in the system. |\n| **Cancel or modify a booking** | Cancel an existing appointment using its booking ID (or help you re‑book a new slot). |\n| **General information** | Provide guidance on how to use the system, explain the next steps, or answer non‑clinical questions. |\n\n*Please note:* I’m not able to diagnose medical conditions or prescribe medication. For any health‑related concerns, I’ll always recommend you speak directly with a qualified healthcare professional.\n\nJust let me know what you’d like to do, and I’ll take care of the rest!"
+    },
+    {
+      "role": "user",
+      "content": "Find me a cardiology doctor."
+    },
+    {
+      "role": "assistant",
+      "content": "Here’s a cardiology specialist available in our system:\n\n| Doctor ID | Name       | Department |\n|-----------|------------|------------|\n| D1        | Dr. Ahmed  | Cardiology |\n\nIf you’d like to check Dr. Ahmed’s available appointment slots, book a time, or need anything else, just let me know!"
+    },
+    {
+      "role": "user",
+      "content": "I want to book an appointment with Dr. Ahmed on December 15, 2026 at 11:00 AM. My name is Ahmed."
+    },
+    {
+      "role": "assistant",
+      "content": "Your appointment has been successfully booked!\n\n**Booking Details**\n- **Patient:** Ahmed  \n- **Doctor:** Dr. Ahmed (Cardiology)  \n- **Date:** 2026‑12‑15  \n- **Time:** 11:00 AM  \n- **Booking ID:** 2  \n- **Status:** Confirmed  \n\nIf you need to view, modify, or cancel this appointment, just let me know!"
+    },
+    {
+      "role": "user",
+      "content": "Show me all bookings."
+    },
+    {
+      "role": "assistant",
+      "content": "Here are all the current bookings in the system:\n\n| Booking ID | Patient | Doctor ID | Date | Time | Status |\n|------------|---------|-----------|------|------|--------|\n| 1 | Ahmed | D1 | 2026‑12‑15 | 10:00 AM | Cancelled |\n| 2 | Ahmed | D1 | 2026‑12‑15 | 11:00 AM | Confirmed |\n\nIf you’d like to reschedule, cancel, or need any other assistance, just let me know!"
+    },
+    {
+      "role": "user",
+      "content": "Cancel booking number 1"
+    },
+    {
+      "role": "assistant",
+      "content": "I’m sorry, but the system couldn’t find a cancellable booking with ID 1 (it may already be cancelled or does not exist). If you’d like to cancel a different appointment or need any other help, just let me know!"
+    },
+    {
+      "role": "user",
+      "content": "Cancel booking "
+    },
+    {
+      "role": "assistant",
+      "content": "Sure! To cancel an appointment, I’ll need the **booking ID** of the reservation you’d like to cancel. Could you please provide the booking ID (e.g., 1, 2, etc.)?"
+    },
+    {
+      "role": "user",
+      "content": "Cancel booking 1"
+    },
+    {
+      "role": "assistant",
+      "content": "The system reports that booking ID 1 cannot be cancelled because it’s either already cancelled or does not exist. If you’d like to cancel a different appointment (e.g., booking ID 2) or need any other assistance, just let me know!"
+    },
+    {
+      "role": "user",
+      "content": "Cancel booking ID1"
+    },
+    {
+      "role": "assistant",
+      "content": "I’m sorry, but booking ID 1 cannot be cancelled because it’s already cancelled or does not exist in the system. If you’d like to cancel a different appointment (for example, booking ID 2) or need any other assistance, just let me know!"
+    }
+  ]
+}
